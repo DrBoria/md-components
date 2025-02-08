@@ -29,7 +29,7 @@ type MenuItemProps = {
     href: string;
     children: ReactNode;
     isSelected?: boolean;
-    onClick: () => void;
+    onClick?: () => void;
 } & TWithBasicElementOffsets;
 
 export const MenuItem = ({ href, children, isSelected: _isSelected, ...rest }: MenuItemProps) => {
