@@ -2,7 +2,7 @@ import React from "react";
 import styled from "styled-components";
 import { useTheme } from "styled-components";
 
-import { LucideIcon } from "../../../default/Icons";
+import { LucideIcon } from "../../Icons";
 
 // Styled component for the button container with theme-based styles
 const ButtonWithArrowContainer = styled.div<{ $disabled?: boolean }>`

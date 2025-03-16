@@ -1,7 +1,7 @@
 import React from "react";
 
-import { Button } from "../../../default/Button";
-import { Tooltip } from "../../../default/Tooltip";
+import { Button } from "../../Button";
+import { Tooltip } from "../../Tooltip";
 
 interface DuplicateButtonProps {
   onClick: () => void;

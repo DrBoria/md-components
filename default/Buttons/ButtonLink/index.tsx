@@ -2,8 +2,8 @@ import React from "react";
 import Link from "next/link";
 import styled from "styled-components";
 
-import type { ButtonProps } from "../../../default/Button";
-import { Button } from "../../../default/Button";
+import type { ButtonProps } from "../../Button";
+import { Button } from "../../Button";
 
 interface ButtonLinkProps extends Omit<ButtonProps, "onClick"> {
   href: string;

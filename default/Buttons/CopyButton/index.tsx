@@ -1,10 +1,10 @@
 import React from "react";
 import { useToasts } from "@keystone-ui/toast";
 
-import type { ButtonSize } from "../../../default/Button";
-import { Button } from "../../../default/Button";
-import { Tooltip } from "../../../default/Tooltip";
-import { useLogger } from "../../../default/Logger";
+import type { ButtonSize } from "../../Button";
+import { Button } from "../../Button";
+import { Tooltip } from "../../Tooltip";
+import { useLogger } from "../../Logger";
 
 interface CopyButtonProps {
   value?: string | null;

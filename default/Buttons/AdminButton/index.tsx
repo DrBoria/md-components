@@ -1,6 +1,6 @@
 import styled from "styled-components";
 
-import { Button } from "../../../default/Button";
+import { Button } from "../../Button";
 
 export const AdminButton = styled(Button)`
   position: fixed;

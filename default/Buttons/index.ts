@@ -1,3 +1,4 @@
+export * from "./ActionsMenuButton";
 export * from "./AdminButton";
 export * from "./ButtonLink";
 export * from "./ButtonWithArrow";

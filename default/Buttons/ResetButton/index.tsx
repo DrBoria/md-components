@@ -1,6 +1,6 @@
 import React from "react";
 
-import { Button } from "../../../default/Button";
+import { Button } from "../../Button";
 
 interface ResetButtonProps {
   onReset: () => void;
