@@ -3,7 +3,7 @@ import styled from 'styled-components';
 
 import type { TComponentProps } from './types';
 
-export const Wrapper = styled(ResponsiveContainer)<TComponentProps>`
+export const Wrapper = styled(({ $variant, $referenceLine, ...props }: any) => <ResponsiveContainer {...props} />)<TComponentProps>`
   ${({ theme: { colors } }) => `
   display: flex;
   align-items: center;
@@ -16,7 +16,7 @@ export const Wrapper = styled(ResponsiveContainer)<TComponentProps>`
   }
 
   .recharts-cartesian-axis-line {
-    stroke: ${colors.sectionContent}};
+    stroke: ${colors.sectionContent};
   }
 
   .recharts-text {
