@@ -2,7 +2,16 @@
 
 React component library for the `@md-code` design system.
 
-Published as ESM. Each public component is exposed as its own subpath, e.g.
+## Install
+
+```bash
+npm i @md-code/components react react-dom styled-components
+```
+
+`react`/`react-dom` `>=18 <20` and `styled-components` `>=6 <7` are peer
+dependencies. ESM only (`"type": "module"`), Node 18 or newer.
+
+Each public component is exposed as its own subpath, e.g.
 
 ```ts
 import { Button } from '@md-code/components/button';
@@ -62,3 +71,8 @@ is kept while the last consumer moves off it; new screens use the catalogue abov
 Every value resolves against the nearest `@md` contract zone theme.
 
 Peer dependencies: `react`, `react-dom` and `styled-components`.
+
+## Repository
+
+- GitHub: <https://github.com/DrBoria/md-components>
+- Licence: Apache-2.0 (`LICENSE`).
