@@ -2,7 +2,7 @@
 
 "name": "@md-code/components",
 
-"version": "0.0.2",
+"version": "0.0.3",
 
 "private": false,
 
@@ -1985,7 +1985,7 @@
 "dependencies": {
 
 
-"@md-code/utils": "^0.0.2",
+"@md-code/utils": "^0.0.3",
 
 
 "@md-code/styles": "^0.0.1",
