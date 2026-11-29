@@ -2,6 +2,13 @@
 	"name": "@md-code/components",
 	"version": "0.0.1",
 	"private": false,
+	"engines": {
+		"node": ">=18"
+	},
+	"packageManager": "pnpm@10.18.3",
+	"publishConfig": {
+		"access": "public"
+	},
 	"type": "module",
 	"files": [
 		"dist",
@@ -511,20 +518,22 @@
 	"description": "",
 	"scripts": {
 		"typecheck": "tsc -p tsconfig.json --noEmit",
-		"format": "prettier --write \"**/*.{ts,tsx,js,jsx,css,json}\" --ignore-path ../../.prettierignore",
-		"format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,css,json}\" --ignore-path ../../.prettierignore",
+		"format": "prettier --write \"**/*.{ts,tsx,js,jsx,css,json}\" --ignore-path .prettierignore",
+		"format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,css,json}\" --ignore-path .prettierignore",
 		"test": "node --test tests/*.test.mjs",
 		"lint": "eslint . && stylelint '**/*.{css,ts,tsx}' && tsc --noEmit",
 		"lint:fix": "eslint . --fix && stylelint '**/*.{css,ts,tsx}' --fix",
 		"build": "vite build && npm run types && copyfiles -u 0 \"**/*.{svg,jpg,jpeg,png,webp,gif,ico}\" dist",
-		"types": "node ../../scripts/emit-types.mjs"
+		"types": "node scripts/emit-types.mjs",
+		"version-packages": "changeset version",
+		"release": "pnpm build && changeset publish"
 	},
 	"keywords": [],
 	"author": "",
-	"license": "ISC",
+	"license": "Apache-2.0",
 	"dependencies": {
-		"@md-code/utils": "^0.0.1",
-		"@md/styles": "workspace:*",
+		"@md-code/utils": "^0.0.2",
+		"@md/styles": "^0.0.1",
 		"@uiw/react-textarea-code-editor": "^3.1.0",
 		"lucide-react": "^0.482.0",
 		"next": "^14.2.14",
@@ -535,9 +544,11 @@
 		"recharts": "^2.13.0"
 	},
 	"devDependencies": {
+		"@changesets/cli": "^2.27.0",
 		"@eslint/eslintrc": "^3.3.0",
 		"@eslint/js": "^9.9.1",
-		"@md/tsconfig": "workspace:*",
+		"@md/eslint": "^0.0.1",
+		"@md/tsconfig": "^0.0.1",
 		"@types/node": "22.13.10",
 		"@types/prismjs": "^1.26.5",
 		"@types/react": "^19.3.0",
