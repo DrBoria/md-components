@@ -1985,10 +1985,10 @@
 "dependencies": {
 
 
-"@md-code/utils": "^0.0.3",
+"@md-code/utils": "workspace:^",
 
 
-"@md-code/styles": "^0.0.1",
+"@md-code/styles": "workspace:^",
 
 
 "@uiw/react-textarea-code-editor": "^3.1.0",
@@ -2028,7 +2028,7 @@
 "@eslint/js": "^9.9.1",
 
 
-"@md-code/config": "^0.0.1",
+"@md-code/config": "workspace:^",
 
 
 "@types/node": "22.13.10",
